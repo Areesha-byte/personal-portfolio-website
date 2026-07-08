@@ -1,0 +1,6 @@
+{
+  "name": "Professional Portfolio",
+  "description": "A premium, agency-level personal portfolio website for Areesha, featuring responsive navigation, an elegant dark glassmorphism layout, and immersive micro-animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
